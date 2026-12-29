@@ -74,7 +74,7 @@ backend/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/lcharanteja999-web/Task-Managment-Backend.git
 ```
 
 **2. Navigate to the project directory**
@@ -166,7 +166,7 @@ Through this project, I practised:
 
 ## 👨‍💻 Author
 
-**Charan**
+**Charan Teja**
 
 GitHub: https://github.com/lcharanteja999-web
 
